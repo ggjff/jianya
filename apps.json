@@ -1,1 +1,30 @@
-{"apps":[{"buildVersion":"1","bundleIdentifier":"com.ggjff.jianya","developerName":"ggjff","downloadURL":"https://github.com/ggjff/jianya/releases/download/v0.1.1/Jianya.ipa","iconURL":"https://raw.githubusercontent.com/ggjff/jianya/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v0.1.1","localizedDescription":"原生 SwiftUI 喜马拉雅第三方客户端（只听不发）：分类发现、搜索、专辑曲目、后台播放。最低 iOS 18.4。","name":"简雅","size":0,"version":"0.1.1","versionDate":"2026-12-16T00:00:00Z","versions":[]}],"identifier":"com.ggjff.jianya.source","name":"简雅","news":[],"sourceURL":"https://raw.githubusercontent.com/ggjff/jianya/main/apps.json"}
+{
+  "apps": [
+    {
+      "buildVersion": "4",
+      "bundleIdentifier": "com.ggjff.jianya",
+      "developerName": "ggjff",
+      "downloadURL": "https://github.com/ggjff/jianya/releases/download/v0.1.4/Jianya.ipa",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/jianya/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v0.1.4",
+      "localizedDescription": "原生 SwiftUI 喜马拉雅第三方客户端（只听不发）：分类发现、搜索、专辑曲目、后台播放。最低 iOS 18.4。",
+      "name": "简雅",
+      "size": 654131,
+      "version": "0.1.4",
+      "versionDate": "2026-12-15T18:20:59Z",
+      "versions": [
+        {
+          "version": "0.1.4",
+          "buildVersion": "4",
+          "date": "2026-12-15T18:20:59Z",
+          "downloadURL": "https://github.com/ggjff/jianya/releases/download/v0.1.4/Jianya.ipa",
+          "size": 654131,
+          "localizedDescription": "- 首版：喜马拉雅只听不发客户端（分类发现、搜索专辑/声音）\n- 专辑曲目分页、正倒序、播放全部\n- 播放器：后台播放、锁屏控制、倍速、上下集\n- 本地收藏专辑与播放历史、深浅模式"
+        }
+      ]
+    }
+  ],
+  "identifier": "com.ggjff.jianya.source",
+  "name": "简雅",
+  "news": [],
+  "sourceURL": "https://raw.githubusercontent.com/ggjff/jianya/main/apps.json"
+}
